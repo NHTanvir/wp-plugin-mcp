@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wp-plugin-mcp"
+version = "0.1.0"
+description = "WordPress MCP server: lets Claude and other AI assistants check a plugin for security risks, release mistakes and missing metadata. Zero dependencies."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["mcp", "mcp-server", "wordpress", "wordpress-plugin", "security", "static-analysis"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/NHTanvir/wp-plugin-mcp"
+
+[project.scripts]
+wp-plugin-mcp = "wp_plugin_mcp.server:main"
+
+[tool.setuptools]
+packages = ["wp_plugin_mcp"]
